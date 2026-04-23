@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subjects - EduBoost</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="subject.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+      <a class="navbar-brand fw-bold" href="index.html">EduBoost</a>
+
+      <button
+        type="button"
+        class="navbar-toggler"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-label="Toggle navigation"
+        title="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="subject.html">Subjects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="quiz.html">Quiz</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="regis.html">Register</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HEADER -->
+    <section class="text-center text-white py-5 bg-primary">
+      <div class="container">
+        <h1 class="fw-bold">All Subjects 📚</h1>
+        <p>Select a subject to start learning</p>
+      </div>
+    </section>
+
+    <!-- SUBJECTS GRID -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <!-- Business -->
+          <div class="col-md-3 col-sm-6">
+            <a href="business.html" class="card p-4 subject-card h-100">
+              <h5>Business Studies</h5>
+              <p>Learn business basics</p>
+            </a>
+          </div>
+
+          <!-- Math -->
+          <div class="col-md-3 col-sm-6">
+            <a href="math.html" class="card p-4 subject-card h-100">
+              <h5>Mathematics</h5>
+              <p>Numbers & calculations</p>
+            </a>
+          </div>
+
+          <!-- English -->
+          <div class="col-md-3 col-sm-6">
+            <a href="eng.html" class="card p-4 subject-card h-100">
+              <h5>English</h5>
+              <p>Grammar & writing</p>
+            </a>
+          </div>
+
+          <!-- Science -->
+          <div class="col-md-3 col-sm-6">
+            <a href="science.html" class="card p-4 subject-card h-100">
+              <h5>Basic Science</h5>
+              <p>Science topics</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+      <p>© 2026 EduBoost NG</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

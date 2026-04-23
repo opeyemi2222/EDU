@@ -1,0 +1,12 @@
+.subject-card {
+  text-decoration: none;
+  color: black;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.subject-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: #f8f9fa;
+}

@@ -1,0 +1,29 @@
+/* HERO SECTION */
+.hero {
+  height: 90vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* SUBJECT CARD */
+.subject-card {
+  text-decoration: none;
+  color: rgb(25, 20, 20);
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.subject-card:hover {
+  transform: translateY(-10px);
+  background: #f8f9fa;
+}
+
+.topic-card {
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.topic-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}

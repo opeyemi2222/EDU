@@ -1,0 +1,7 @@
+form {
+  border-radius: 15px;
+}
+
+form input, form select {
+  border-radius: 10px;
+}
